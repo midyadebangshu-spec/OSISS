@@ -2007,6 +2007,8 @@ Running the evaluation while the API server is up can run out of GPU memory on a
 
 ## 17. Licenses
 
-This project is open source and intended for academic and institutional deployment. Dependencies keep their own licenses; please check them before redistributing or deploying commercially. In particular:
+OSISS is released under the [MIT License](LICENSE). Copyright (c) 2026 Debangshu Midya.
+
+It is intended for academic and institutional deployment. Dependencies keep their own licenses; please check them before redistributing or deploying commercially. In particular:
 **PyMuPDF** is AGPL-3.0 (or commercial), **Elasticsearch 8.10** is under the Elastic License 2.0 / SSPL, and `deepset/xlm-roberta-large-squad2` is CC-BY-4.0 (attribution required). The embedder (MIT), reranker (Apache-2.0),
 transliteration model (MIT), Tesseract (Apache-2.0), React / Vite / Tailwind (MIT) and the Python libraries listed in [section 3](#3-tech-stack-libraries-and-models) carry permissive licenses.

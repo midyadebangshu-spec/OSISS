@@ -3,6 +3,7 @@
   "productName": "OSISS Admin",
   "private": true,
   "version": "1.0.1",
+  "license": "MIT",
   "type": "module",
   "description": "Desktop admin app for the OSISS search server",
   "homepage": "https://github.com/midyadebangshu-spec/OSISS",
